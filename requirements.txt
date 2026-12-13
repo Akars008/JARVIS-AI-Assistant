@@ -1,0 +1,7 @@
+SpeechRecognition
+PyAudioWPatch
+ollama
+pyttsx3
+pycaw
+comtypes
+chromadb
